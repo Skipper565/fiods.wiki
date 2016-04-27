@@ -8,7 +8,7 @@ Here is the original assignment:
 > "Studenti navrhnou a implementují webový dialogový systém v jazyce Java s rozhraním popsaným pomocí standardů W3C   Voice Browser Activity, který umožní pomocí dotazů v přírozeném jazyce (hlasově nebo textově) prohledávat souborovou  kartotéku v souboru ve formátu Open Document Spreadsheet. Soubor může obsahovat více tabulek, které jsou pojmenovány, a které obsahují strukturovaná data, vždy jeden záznam na jednom řádku v tabulce. 1. řádek dané tabulky obsahuje popis jednotlivých atributů, podle kterých lze vyhledávat. Ukázková data dodá zadavatel." 
 
 The project is being developed by 4 students:
-* Petr Zeman - Team leader
+* Petr Zeman
 * Michal Krchňák 
 * Stanislav Černý
 * Juraj Uhlár
