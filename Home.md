@@ -12,3 +12,6 @@ The project is being developed by 4 students:
 * Petr Zeman: Back-end (Java), code review
 * Michal Krchňák: Front-End development
 * Stanislav Černý: XML development, unit-testing
+
+### Application Workflow
+![Application Workflow](https://github.com/Skipper565/fiods/blob/gh-pages/pb138.jpg)
