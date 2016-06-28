@@ -14,4 +14,4 @@ The project is being developed by 4 students:
 * Stanislav Černý: XML development, unit-testing
 
 ### Application Workflow
-![Application Workflow](https://github.com/Skipper565/fiods/blob/gh-pages/pb138.jpg)
+![Application Workflow](https://github.com/Skipper565/fiods/blob/gh-pages/diagram.png)
