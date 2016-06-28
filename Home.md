@@ -14,7 +14,7 @@ The project is being developed by 4 students:
 * Stanislav Černý: Back-end: ODS files extraction, code refactoring
 
 ### JavaDoc
-[JavaDoc](https://github.com/Skipper565/fiods/blob/gh-pages/javaDoc/index.html)
+[JavaDoc](https://Skipper565.github.io/fiods/javaDoc/index.html)
 
 ### GitHub Pages
 [GH-Pages](https://Skipper565.github.io/fiods)
