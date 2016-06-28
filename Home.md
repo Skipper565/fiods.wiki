@@ -13,7 +13,7 @@ The project is being developed by 4 students:
 * Michal Krchňák: Front-End development, ODS search [DocBook](https://Skipper565.github.io/fiods/docBooks/misoReport.xml) [html](https://Skipper565.github.io/fiods/docBooks/misoReport.html)
 * Stanislav Černý: Back-end: ODS files extraction, code refactoring [DocBook](https://Skipper565.github.io/fiods/docBooks/stanoReport.xml) [html](https://Skipper565.github.io/fiods/docBooks/stanoReport.html)
 
-### Used tehchnologies
+#### Used technologies
 * Java, Java.utils.Zip 
 * JavaDoc
 * IntelliJ Idea + Maven
