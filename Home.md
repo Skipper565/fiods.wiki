@@ -21,7 +21,10 @@ The project is being developed by 4 students:
 * Apache Tomcat
 * OpenShift (http://fiods-pb138dev.rhcloud.com/)
 
-
+### Run instructions
+You can download  a [war archive](https://drive.google.com/file/d/0B9bVUoNaAzw6MnRGTWRJRXRldVE/view) and run it using Tomcat or similar software.
+But the application is also simply available online at (http://fiods-pb138dev.rhcloud.com/)
+For demonstration of the VoiceXML interface, dial +420 388 880 025 and follow instructions.
  
 
 ### JavaDoc
