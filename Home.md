@@ -9,9 +9,12 @@ Here is the original assignment:
 
 The project is being developed by 4 students:
 * Juraj Uhlár: Team leader, Voice Browser Activity integration
-* Petr Zeman: Back-end (Java), code review
-* Michal Krchňák: Front-End development
-* Stanislav Černý: XML development, unit-testing
+* Petr Zeman: Back-end (Java), application design, JVoiceXML implementation
+* Michal Krchňák: Front-End development, ODS search
+* Stanislav Černý: Back-end: ODS files extraction, code refactoring
 
-### Application Workflow
-![Application Workflow](https://github.com/Skipper565/fiods/blob/gh-pages/diagram.png)
+### JavaDoc
+![JavaDoc](https://github.com/Skipper565/fiods/blob/gh-pages/javaDoc/index.html)
+
+### Class Diagram
+![Class Diagram](https://github.com/Skipper565/fiods/blob/gh-pages/diagram.png)
