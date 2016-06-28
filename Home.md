@@ -30,5 +30,8 @@ The project is being developed by 4 students:
 ### GitHub Pages
 [GH-Pages](https://Skipper565.github.io/fiods)
 
+### Presentation
+[Presentation](https://docs.google.com/presentation/d/1dsDxJqXUZ0Mv-EjzC9EcTH1ZMu-KaKx9Mw1oFhRJA90/edit?usp=sharing)
+
 ### Class Diagram
 ![Class Diagram](https://github.com/Skipper565/fiods/blob/gh-pages/diagram.png)
