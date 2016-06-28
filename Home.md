@@ -28,7 +28,7 @@ The project is being developed by 4 students:
 [JavaDoc](https://Skipper565.github.io/fiods/javaDoc/index.html)
 
 ### GitHub Pages
-[GH-Pages](https://Skipper565.github.io/fiods)
+[GH-Pages](https://Skipper565.github.io/fiods/index.html)
 
 ### Presentation
 [Presentation](https://docs.google.com/presentation/d/1dsDxJqXUZ0Mv-EjzC9EcTH1ZMu-KaKx9Mw1oFhRJA90/edit?usp=sharing)
